@@ -3,37 +3,92 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yves Murhula Mapendo (jeys47) — Software Engineering Student</title>
-  <meta name="description" content="Official portfolio of Yves Murhula Mapendo (jeys47), Software Engineering Student in Bukavu, DRC specializing in AI/ML, Systems, C, and Python." />
+  <title>Yves Murhula Mapendo (jeys47) — Software Engineering &amp; AI</title>
+  <meta name="description" content="Official portfolio of Yves Murhula Mapendo (jeys47), Software Engineering Student in Bukavu, DRC specializing in AI/ML, Systems Programming, Backend Architecture, and Databases." />
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 50px auto; padding: 0 20px; line-height: 1.6; color: #1f2328; }
-    h1 { margin-bottom: 5px; }
-    .subtitle { color: #59636e; margin-top: 0; font-weight: 500; }
-    .links a { display: inline-block; margin-right: 12px; padding: 8px 14px; background: #0969da; color: #fff; text-decoration: none; border-radius: 6px; font-weight: 500; }
-    .projects li { margin-bottom: 10px; }
+    :root { --bg: #ffffff; --text: #1f2328; --muted: #59636e; --accent: #0969da; --border: #d0d7de; --card: #f6f8fa; }
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 45px auto; padding: 0 20px; line-height: 1.6; color: var(--text); background: var(--bg); }
+    h1 { margin-bottom: 4px; font-size: 1.9rem; }
+    h2 { margin-top: 36px; border-bottom: 1px solid var(--border); padding-bottom: 6px; font-size: 1.3rem; }
+    .subtitle { color: var(--muted); margin-top: 0; font-weight: 500; }
+    .links { margin: 20px 0; }
+    .links a { display: inline-block; margin-right: 10px; margin-bottom: 8px; padding: 8px 14px; background: var(--accent); color: #fff; text-decoration: none; border-radius: 6px; font-weight: 500; font-size: 0.95rem; }
+    .links a:hover { opacity: 0.9; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; }
+    .card-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+    .card-title { font-weight: 700; font-size: 1.05rem; color: var(--accent); text-decoration: none; }
+    .card-title:hover { text-decoration: underline; }
+    .tag { font-size: 0.8rem; color: var(--muted); background: #eaeef2; padding: 2px 8px; border-radius: 12px; font-family: ui-monospace, monospace; }
+    .card p { margin: 8px 0 0 0; font-size: 0.95rem; }
   </style>
 </head>
 <body>
   <h1>Yves Murhula Mapendo (jeys47)</h1>
-  <p class="subtitle">Software Engineering Student | AI/ML, Systems &amp; Backend Developer — Bukavu, DRC</p>
+  <p class="subtitle">Software Engineering Student (Bac 3) | AI/ML, Systems &amp; Backend Developer — Bukavu, DRC</p>
 
   <p>
-    Hi, I'm <strong>Yves Murhula Mapendo</strong> (known online as <strong>jeys47</strong>). 
-    I am a Software Engineering student exploring Artificial Intelligence, systems programming, and low-level computing using C, Python, PHP, Linux, and Docker.
+    Hi, I'm <strong>Yves Murhula Mapendo</strong> (online as <strong>jeys47</strong>).
+    I focus on Artificial Intelligence, low-level systems programming, backend architectures, and relational databases using C, Python, PHP, SQL, Linux, and Docker.
   </p>
 
   <div class="links">
-    <a href="https://github.com" rel="me">GitHub (@jeys47)</a>
-    <a href="https://linkedin.com" rel="me">LinkedIn</a>
-    <a href="https://x.com" rel="me">X (@yvesmapendo)</a>
+    <a href="https://github.com/jeys47" rel="me">GitHub (@jeys47)</a>
+    <a href="https://www.linkedin.com/in/yves-murhula-mapendo" rel="me">LinkedIn</a>
+    <a href="https://x.com/yvesmapendo" rel="me">X (@yvesmapendo)</a>
   </div>
 
   <h2>Featured Projects</h2>
-  <ul class="projects">
-    <li><strong><a href="https://github.com/vortish">Vortish</a></strong> — A minimalist educational Unix shell written in C for Ubuntu.</li>
-    <li><strong><a href="https://github.com/transformer_from_scratch">Transformer from Scratch</a></strong> — Building a Transformer neural network architecture from scratch in Python.</li>
-    <li><strong><a href="https://github.com/sentiment-analyzer">Sentiment Analyzer</a></strong> — Sentiment and emotion detection tool powered by PHP and DeepSeek API.</li>
-    <li><strong><a href="https://github.com/cash_power">Cash Power Simulation</a></strong> — Prepaid electricity simulation project in Python.</li>
-  </ul>
+  <div class="grid">
+    <div class="card">
+      <div class="card-header">
+        <a class="card-title" href="https://github.com/jeys47/vortish">Vortish (Vortex Shell)</a>
+        <span class="tag">C · Linux · POSIX</span>
+      </div>
+      <p>Custom Unix command-line shell built from scratch in C for Linux, implementing a REPL loop, process creation (<code>fork</code>/<code>exec</code>), and built-in commands.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <a class="card-title" href="https://github.com/jeys47/Transformer_from_scratch">Transformer from Scratch</a>
+        <span class="tag">Python · Deep Learning</span>
+      </div>
+      <p>Clean implementation of the Transformer neural network architecture from scratch in Python, covering self-attention mechanisms, positional encoding, and encoder-decoder blocks.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <a class="card-title" href="https://github.com/jeys47/supermarket_sis_optimization">Supermarket SIS Optimization</a>
+        <span class="tag">Python · K-Means · FP-Growth · Streamlit</span>
+      </div>
+      <p>Retail shelf optimization and spatial incoherence analysis engine combining K-Means clustering and FP-Growth association rules with an interactive Streamlit dashboard.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <a class="card-title" href="https://github.com/jeys47">PoliScope AI (PoliScope Lite)</a>
+        <span class="tag">FastAPI · Laravel · Docker · NLP</span>
+      </div>
+      <p>Strategic intelligence, discourse analysis, and automated news tracking platform tailored for African media and policy monitoring.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <a class="card-title" href="https://github.com/jeys47/Basic_Spam_Classifier">Spam/Ham Classifier</a>
+        <span class="tag">Jupyter Notebook • Python • Sckiti-learn • NLTK</span>
+      </div>
+      <p>This project is an SMS message classifier capable of distinguishing between spam (unwanted) messages and ham (legitimate) messages.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <a class="card-title" href="https://github.com/jeys47/cv-parser-ai">CV Parser AI</a>
+        <span class="tag">Streamlit, spaCy, Sentence-Transformers et SQLAlchemy</span>
+      </div>
+      <p>ATS & CV Screening System using Streamlit & NLP</p>
+    </div>
+
+    
+  </div>
 </body>
 </html>
